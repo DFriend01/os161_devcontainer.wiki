@@ -92,6 +92,10 @@ an alternative to having a `.vscode` directory.
 
 7. Build your kernel with `ctrl + shift + b` and selecting a kernel to configure (i.e. `DUMBVM`). You can also do it yourself by following the [instructions here](https://people.ece.ubc.ca/~os161/os161-site/build-os161.html).
 
+> [!WARNING]
+> Don't be surprised if you get some build errors on the first attempt. This devcontainer utilizes more modern linkers than were used
+> during the development of the OS161 skeleton code. In my experience so far, resolving these errors is relatively trivial.
+
 8. Open a new terminal `Terminal > New Terminal` and then run your kernel:
 
 ```
