@@ -59,7 +59,7 @@ to set up your own repository.
 4. Start VS Code with the `os161_devcontainer` as the project directory:
 
 ```
-cd os161_devcontainer
+cd ..
 code .
 ```
 
