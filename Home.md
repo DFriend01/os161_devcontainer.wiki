@@ -1,4 +1,4 @@
-Welcome to the os161_devcontainer wiki!
+Welcome to the OS161 Devcontainer wiki!
 
 Getting started? Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup).
 
