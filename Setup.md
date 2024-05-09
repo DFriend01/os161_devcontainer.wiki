@@ -1,6 +1,9 @@
 # Prerequisites
 
-1. Docker must be installed. The installation process looks different depending on the operating system:
+1. In my experience, at least 16GB of RAM is required to run the devcontainer without any issues on Windows and Mac. You might get away with using less
+if you are running on native Linux since it seems to manage memory better when using Docker 🤷
+
+2. Docker must be installed. The installation process looks different depending on the operating system:
     - Windows 11
         - [Install WSL and Ubuntu](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
         - [Install Docker Desktop](https://docs.docker.com/desktop/install/windows-install/)
@@ -11,7 +14,7 @@
         - [Manage Docker as a Non-Root User](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
         - [Configure to Start on Boot](https://docs.docker.com/engine/install/linux-postinstall/#configure-docker-to-start-on-boot) (Optional)
 
-2. [VS Code must be installed](https://code.visualstudio.com/download) to take full advantage of all the devcontainer's features. Once VS Code
+3. [VS Code must be installed](https://code.visualstudio.com/download) to take full advantage of all the devcontainer's features. Once VS Code
 is installed, be sure to install the [Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
 ![Screenshot 2024-05-03 010632](https://github.com/DFriend01/os161_devcontainer/assets/69879126/f261c9ad-5544-487b-a92f-e6e852650a19)
