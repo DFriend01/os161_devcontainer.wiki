@@ -75,7 +75,7 @@ search for `Dev Containers: Rebuild and Reopen in Container` and select that opt
 
 ![Screenshot 2024-05-03 013433](https://github.com/DFriend01/os161_devcontainer/assets/69879126/b5e37075-8a4b-43ad-88b7-c6dc755a80e2)
 
-Wait for the devcontainer to finish building.
+Wait for the devcontainer to finish building. Subsequent builds should be quicker due to layer caching.
 
 > [!NOTE]
 > If you experience the error "Missing GCLIB >= 2.28" (or something similar) when building the devcontainer, this is a result of a
