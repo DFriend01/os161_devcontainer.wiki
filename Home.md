@@ -1,5 +1,7 @@
 Welcome to the OS161 Devcontainer wiki! Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup) to get started.
 
+The development of this repository has been inspired by [Sailbot Workspace](https://github.com/UBCSailbot/sailbot_workspace), which is a development
+environment used by [UBC Sailbot](https://www.ubcsailbot.org/) to develop their software.
 
 # Overview
 
