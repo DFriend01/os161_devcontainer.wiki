@@ -1,9 +1,8 @@
-# OS161 Devcontainer Wiki
 Welcome to the os161_devcontainer wiki!
 
 Getting started? Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup).
 
-## Features
+# Features
 
 Check out the VS Code documentation on [developing inside containers](https://code.visualstudio.com/docs/devcontainers/containers).
 The devcontainer is able to take advantage of many VS Code configuration options, so feel free to play around with it yourself!
