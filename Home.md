@@ -1,7 +1,11 @@
-Welcome to the OS161 Devcontainer wiki! Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup) to get started.
+Welcome to the OS161 Devcontainer wiki! The development of this repository began during my teaching assistantship at UBC for
+the course CPEN 331 (Operating Systems).
 
 The development of this repository has been inspired by [Sailbot Workspace](https://github.com/UBCSailbot/sailbot_workspace), which is a development
-environment used by [UBC Sailbot](https://www.ubcsailbot.org/) to develop their software.
+environment used by [UBC Sailbot](https://www.ubcsailbot.org/) to develop their software. Much of the configuration that the devcontainer employs
+comes from the instructions from [OS161 at UBC](https://people.ece.ubc.ca/~os161/os161-site/index.html).
+
+Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup) to get started.
 
 # Overview
 
