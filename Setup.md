@@ -147,3 +147,8 @@ can also be started in the command line:
 ```bash
 cd $WORKSPACE_DIR/os161/root && sys161 kernel
 ```
+
+---
+
+9. `ctrl + shift + p` and `Tasks: Run Task` gives a list of a few common tasks that have been automated
+(running the kernel, building, and cleaning).
