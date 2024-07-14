@@ -3,6 +3,8 @@
 1. In my experience, at least 16GB of RAM is required to run the devcontainer without any issues on Windows and Mac. You might get away with using less
 if you are running on native Linux since it seems to manage memory better when using Docker 🤷
 
+---
+
 2. Docker must be installed. The installation process looks different depending on the operating system:
     - Windows 11
         - [Install WSL and Ubuntu](https://ubuntu.com/tutorials/install-ubuntu-on-wsl2-on-windows-11-with-gui-support#1-overview)
@@ -14,16 +16,22 @@ if you are running on native Linux since it seems to manage memory better when u
         - [Manage Docker as a Non-Root User](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
         - [Configure to Start on Boot](https://docs.docker.com/engine/install/linux-postinstall/#configure-docker-to-start-on-boot) (Optional)
 
+---
+
 3. [VS Code must be installed](https://code.visualstudio.com/download). Once VS Code is installed, install the
 [Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack).
 
 ![Screenshot 2024-05-03 010632](https://github.com/DFriend01/os161_devcontainer/assets/69879126/f261c9ad-5544-487b-a92f-e6e852650a19)
+
+---
 
 # Devcontainer Setup Steps
 
 1. Ensure that the docker daemon is running. You can check that `docker --version` returns an error-free
 output in the CLI. If you installed Docker Desktop for Windows or MacOS, starting it will start the
 docker daemon.
+
+---
 
 2. Clone this repository:
 
@@ -40,18 +48,20 @@ cd ${HOME} && git clone https://github.com/DFriend01/os161_devcontainer.git
 > `//wsl.localhost/<DISTRO NAME>/home/<USERNAME>`.
 > See the [windows terminal documentation](https://learn.microsoft.com/en-us/windows/terminal/customize-settings/profile-general#starting-directory).
 
+---
+
 3. Clone your OS161 source code into the devcontainer:
 
 > [!IMPORTANT]
 > Your os161 code must be contained inside `os161_devcontainer/os161/src`
 
-### If you already have a repository for os161
+**_If you already have a repository for os161_**
 
 ```bash
 cd os161_devcontainer/os161 && git clone <REPO URL> src
 ```
 
-### If you do not have a repository for os161
+**_If you do not have a repository for os161_**
 
 The instructions are adapted from [here](https://people.ece.ubc.ca/~os161/os161-site/git-use.html).
 
@@ -84,6 +94,8 @@ git commit -am "Initial commit of os161"
 git push origin main
 ```
 
+---
+
 4. Start VS Code with the `os161_devcontainer` as the project directory:
 
 ```bash
@@ -91,6 +103,8 @@ git push origin main
 cd ../.. && pwd
 code .
 ```
+
+---
 
 5. VS Code should prompt you to reopen in the devcontainer. Accept the prompt.
 
@@ -110,6 +124,8 @@ Wait for the devcontainer to finish building. Subsequent builds should be quicke
 > [here](https://github.com/microsoft/vscode/issues/203375). However, the easiest workaround is to downgrade to VS Code 1.85 and disable
 > auto updates.
 
+---
+
 6. Open the `os161.code-workspace` file and click the "Open Workspace" button. You should see a purple border on your VS Code window.
 
 ![Screenshot 2024-05-03 015724](https://github.com/DFriend01/os161_devcontainer/assets/69879126/097edd24-7a9c-4a8f-8cc1-d4292a380ff4)
@@ -119,7 +135,11 @@ Wait for the devcontainer to finish building. Subsequent builds should be quicke
 This will provide access to VS Code settings and configurations
 specific to the devcontainer using a [VS Code Workspace](https://code.visualstudio.com/docs/editor/workspaces).
 
+---
+
 7. Build your kernel with `ctrl + shift + b` and selecting a kernel to configure (i.e. `DUMBVM`). You can also do it yourself by following the [instructions here](https://people.ece.ubc.ca/~os161/os161-site/build-os161.html).
+
+---
 
 8. Open a new terminal `Terminal > New Terminal` and then run your kernel `Run > Start Debugging`. Alternatively, the kernel
 can also be started in the command line:
