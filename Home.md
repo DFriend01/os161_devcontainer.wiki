@@ -2,7 +2,7 @@ Welcome to the OS161 Devcontainer wiki! The development of this repository began
 the course CPEN 331 (Operating Systems).
 
 The development of this repository has been inspired by [Sailbot Workspace](https://github.com/UBCSailbot/sailbot_workspace), which is a development
-environment used by [UBC Sailbot](https://www.ubcsailbot.org/) to develop their software. Much of the configuration that the devcontainer employs
+environment used by [UBC Sailbot](https://www.ubcsailbot.org/) to develop their software. Much of the configuration used in the devcontainer
 comes from the instructions from [OS161 at UBC](https://people.ece.ubc.ca/~os161/os161-site/index.html).
 
 Check out the [setup instructions](https://github.com/DFriend01/os161_devcontainer/wiki/Setup) to get started.
@@ -13,12 +13,11 @@ Check out the [setup instructions](https://github.com/DFriend01/os161_devcontain
 *Devcontainer architecture*
 
 The devcontainer uses Ubuntu 22.04 as the base image. From there, additional dependencies
-are installed as part of the docker image. Docker virtualizes the operating system, meaning
-that when inside the devcontainer, it is almost like having the Ubuntu 22.04 distro installed
+are installed as part of the docker image. It is almost like having the Ubuntu 22.04 distro installed
 on your machine.
 
-Docker containers by themselves are incapable of having persisting storage. Once a container is stopped,
-the data inside is wiped. The devcontainer handles this issue by utilizing a [bind mount](https://docs.docker.com/storage/bind-mounts/).
+Docker containers by themselves are incapable of having persisting storage.
+The devcontainer handles this issue by utilizing a [bind mount](https://docs.docker.com/storage/bind-mounts/).
 The bind mount is mapped between the location of the `os161_devcontainer` clone on your host machine and the directory
 specified by the environment variable `$WORKSPACE_DIR` inside the devcontainer (which is `/workspace` by default).
 The changes made in the mounted directory are observed both in the local host and the devcontainer.
