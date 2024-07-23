@@ -86,6 +86,8 @@ Get a copy of the source code and push to main:
 
 ```bash
 # Ensure that you are inside the src directory
+# If wget fails with error 404, also try getting the source from
+# http://www.os161.org/download
 wget http://people.ece.ubc.ca/os161/download/os161-CPEN331-base-2016.tar.gz \
 && tar -xvzf os161-CPEN331-base-2016.tar.gz \
 && rm os161-CPEN331-base-2016.tar.gz
